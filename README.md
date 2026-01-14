@@ -18,9 +18,13 @@ a partir de dados armazenados em um arquivo CSV.
 - Python 3.x
 - Time
 - PyAutoGUI
-``` pip install pyautogui ```
+```bash 
+pip install pyautogui
+```
 - Pandas
-``` pip install pandas```
+```bash 
+pip install pandas
+```
 
 ---
 
